@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=30&duration=3000&pause=1200&color=FFB547&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Pourii+%F0%9F%91%8B;Full-stack+developer;I+ship+real+systems+people+use" alt="Hi, I'm Pourii" />
 
-**Full-stack developer from Iran** · .NET at the core, React and React Native on the front, WoW addons for fun.
+**Full-stack developer** · .NET at the core, React and React Native on the front, WoW addons for fun.
 
 </div>
 
